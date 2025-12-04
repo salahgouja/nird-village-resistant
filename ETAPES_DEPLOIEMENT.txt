@@ -1,0 +1,94 @@
+═══════════════════════════════════════════════════════════════
+  🚀 GUIDE DE DÉPLOIEMENT - NIRD VILLAGE RÉSISTANT
+═══════════════════════════════════════════════════════════════
+
+✅ Votre projet est PRÊT pour le déploiement !
+✅ Le build fonctionne correctement
+✅ Tous les fichiers sont configurés
+
+═══════════════════════════════════════════════════════════════
+  ÉTAPE 1 : CRÉER UN DÉPÔT GITHUB (2 minutes)
+═══════════════════════════════════════════════════════════════
+
+1. Allez sur https://github.com
+2. Cliquez sur le bouton "+" en haut à droite
+3. Sélectionnez "New repository"
+4. Nommez-le : nird-village-resistant
+5. Description : "Le Village Numérique Résistant - NIRD"
+6. Choisissez "Public" (pour le gratuit)
+7. NE COCHEZ PAS "Initialize with README"
+8. Cliquez sur "Create repository"
+
+═══════════════════════════════════════════════════════════════
+  ÉTAPE 2 : POUSSER VOTRE CODE (1 minute)
+═══════════════════════════════════════════════════════════════
+
+Ouvrez PowerShell dans le dossier du projet et exécutez :
+
+git add .
+git commit -m "Initial commit - NIRD Village Résistant"
+git remote add origin https://github.com/VOTRE-USERNAME/nird-village-resistant.git
+git branch -M main
+git push -u origin main
+
+(Remplacez VOTRE-USERNAME par votre nom d'utilisateur GitHub)
+
+═══════════════════════════════════════════════════════════════
+  ÉTAPE 3 : DÉPLOYER SUR VERCEL (2 minutes)
+═══════════════════════════════════════════════════════════════
+
+1. Allez sur https://vercel.com
+2. Cliquez sur "Sign Up" (ou "Log In")
+3. Choisissez "Continue with GitHub"
+4. Autorisez Vercel à accéder à vos dépôts
+5. Cliquez sur "Add New Project"
+6. Sélectionnez votre dépôt "nird-village-resistant"
+7. Vercel détectera automatiquement Next.js
+8. Cliquez sur "Deploy"
+9. Attendez 2-3 minutes ⏳
+
+═══════════════════════════════════════════════════════════════
+  ✅ C'EST FAIT !
+═══════════════════════════════════════════════════════════════
+
+Votre site sera accessible sur :
+https://nird-village-resistant.vercel.app
+
+(ou un nom similaire)
+
+═══════════════════════════════════════════════════════════════
+  📝 NOTES IMPORTANTES
+═══════════════════════════════════════════════════════════════
+
+✅ Déploiement automatique : Chaque fois que vous poussez du code
+   sur GitHub, le site se met à jour automatiquement
+
+✅ HTTPS/SSL : Inclus automatiquement (gratuit)
+
+✅ CDN global : Votre site sera rapide partout dans le monde
+
+✅ Gratuit : Vercel est gratuit pour les projets open source
+
+✅ Hébergement vert : Vercel utilise des énergies renouvelables
+
+═══════════════════════════════════════════════════════════════
+  🔄 MISE À JOUR DU SITE
+═══════════════════════════════════════════════════════════════
+
+Pour mettre à jour le site après des modifications :
+
+git add .
+git commit -m "Description des modifications"
+git push origin main
+
+Le site sera automatiquement mis à jour en 2-3 minutes !
+
+═══════════════════════════════════════════════════════════════
+  🆘 BESOIN D'AIDE ?
+═══════════════════════════════════════════════════════════════
+
+📖 Consultez QUICK_DEPLOY.md pour un guide détaillé
+📖 Consultez DEPLOYMENT.md pour toutes les options d'hébergement
+
+═══════════════════════════════════════════════════════════════
+
